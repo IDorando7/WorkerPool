@@ -1,0 +1,192 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Add data models in `master/models.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163265
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965173049
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965266587
+      }
+    ],
+    "2. Implement disk-path generation in `master/paths.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163328
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965174483
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965268087
+      }
+    ],
+    "3. Write path tests in `tests/test_paths.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163372
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965273827
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965363271
+      }
+    ],
+    "4. Implement ranking-page parsing in `master/parser.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163421
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965274739
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965364258
+      }
+    ],
+    "5. Write parser tests in `tests/test_parser.py` using the saved fixture": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163457
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965371410
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965449506
+      }
+    ],
+    "6. Implement page sources in `master/pagesource.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163523
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965175223
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965268720
+      }
+    ],
+    "7. Implement crawler orchestration in `master/crawler.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163561
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965370282
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965450253
+      }
+    ],
+    "8. Implement crawler configuration in `master/config.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163590
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965276077
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965365287
+      }
+    ],
+    "9. Replace the master entry point `master/__main__.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163627
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965455406
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965535885
+      }
+    ],
+    "10. Write crawler integration tests in `tests/test_crawler.py`": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163657
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965539829
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965608717
+      }
+    ],
+    "11. Verify the full Phase 2 functional output": [
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965163689
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965612730
+      },
+      {
+        "executionId": "285b397b-61a8-4e71-a6c1-1e6d00a5d56a",
+        "chatSessionId": "sess_eb6534e9-e1ac-40cb-9a72-125e50118162",
+        "timestamp": 1797965666570
+      }
+    ]
+  }
+}
