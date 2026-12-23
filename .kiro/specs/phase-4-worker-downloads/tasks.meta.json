@@ -1,0 +1,107 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Implement the download-and-save logic in `worker/download.py`": [
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033079641
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033086794
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033152427
+      }
+    ],
+    "2. Write download unit tests in `tests/test_download.py`": [
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033079689
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033160628
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033233639
+      }
+    ],
+    "3. Add `worker/config.py` with the HTTP-timeout flag": [
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033079711
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033087925
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033153250
+      }
+    ],
+    "4. Implement the consumption loop in `worker/__main__.py`": [
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033079743
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033161644
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033234451
+      }
+    ],
+    "5. Write loop and end-to-end worker tests in `tests/test_worker_loop.py`": [
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033079776
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033238254
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033367257
+      }
+    ],
+    "6. Verify the full Phase 4 functional output": [
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033079818
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033370946
+      },
+      {
+        "executionId": "63883660-fdf2-47a8-bbf6-5b5928a1492c",
+        "chatSessionId": "sess_82043f6f-39d1-4754-8fb7-639da5aa722d",
+        "timestamp": 1798033434345
+      }
+    ]
+  }
+}
