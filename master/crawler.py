@@ -65,6 +65,13 @@ def build_tasks_for_country(
             )
             continue
         tasks.append(message)
+        log.debug(
+            "country %s: task %d -> link %s, disk_path %s",
+            country,
+            link.position,
+            message["link"],
+            message["disk_path"],
+        )
     return tasks, skipped
 
 
