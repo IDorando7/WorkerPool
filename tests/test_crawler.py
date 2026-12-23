@@ -108,15 +108,26 @@ def test_all_tasks_are_valid_messages() -> None:
 
 
 def test_main_exit_codes() -> None:
-    """main returns 0 when a country succeeds and non-zero when all fail."""
+    """main returns 0 when a country succeeds and non-zero when all fail.
+
+    Uses ``--no-enqueue`` so the exit code reflects the Phase 2 crawl rule
+    alone, with no Redis contact (the Phase 3 enqueue path is covered by the
+    end-to-end tests in ``tests/test_master_enqueue.py``).
+    """
     local_dir = str(FIXTURES_DIR)
 
     ok = main(
-        ["--source", "local", "--local-dir", local_dir, "--country", "romania"]
+        [
+            "--source", "local", "--local-dir", local_dir,
+            "--country", "romania", "--no-enqueue",
+        ]
     )
     assert ok == 0
 
     fail = main(
-        ["--source", "local", "--local-dir", local_dir, "--country", "doesnotexist"]
+        [
+            "--source", "local", "--local-dir", local_dir,
+            "--country", "doesnotexist", "--no-enqueue",
+        ]
     )
     assert fail != 0

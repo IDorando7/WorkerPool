@@ -10,17 +10,31 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from common.config import build_arg_parser
+from common.config import (
+    DEFAULT_QUEUE_NAME,
+    DEFAULT_REDIS_HOST,
+    DEFAULT_REDIS_PORT,
+    build_arg_parser,
+)
+from master.enqueue import RetryPolicy
 
 DEFAULT_TOP_N = 20
 DEFAULT_OUT_BASE = "downloads"
 DEFAULT_SOURCE = "live"
 DEFAULT_HTTP_TIMEOUT = 10.0
+DEFAULT_ENQUEUE_RETRIES = 3
+DEFAULT_RETRY_BACKOFF = 0.5
 
 
 @dataclass(frozen=True)
 class CrawlerConfig:
-    """Resolved configuration for one master crawler run."""
+    """Resolved configuration for one master crawler run.
+
+    Carries the Phase 2 crawler settings plus the inherited Phase 1 connection
+    fields (``redis_host``, ``redis_port``, ``queue_name``) so
+    :func:`common.queue.create_client` works unchanged, and the Phase 3 enqueue
+    flags (``no_enqueue``, ``enqueue_retries``, ``retry_backoff``).
+    """
 
     countries: list[str]
     source: str
@@ -29,6 +43,25 @@ class CrawlerConfig:
     out_base: str
     log_level: str
     http_timeout: float
+    redis_host: str = DEFAULT_REDIS_HOST
+    redis_port: int = DEFAULT_REDIS_PORT
+    queue_name: str = DEFAULT_QUEUE_NAME
+    no_enqueue: bool = False
+    enqueue_retries: int = DEFAULT_ENQUEUE_RETRIES
+    retry_backoff: float = DEFAULT_RETRY_BACKOFF
+
+
+def retry_policy_of(config: CrawlerConfig) -> RetryPolicy:
+    """Build a :class:`~master.enqueue.RetryPolicy` from ``config``.
+
+    Maps the two enqueue retry fields onto the policy: ``enqueue_retries``
+    becomes the total attempts per task and ``retry_backoff`` the base backoff
+    delay in seconds.
+    """
+    return RetryPolicy(
+        max_attempts=config.enqueue_retries,
+        base_delay=config.retry_backoff,
+    )
 
 
 def load_crawler_config(argv: list[str] | None = None) -> CrawlerConfig:
@@ -80,6 +113,23 @@ def load_crawler_config(argv: list[str] | None = None) -> CrawlerConfig:
         default=DEFAULT_HTTP_TIMEOUT,
         help="Per-request HTTP timeout in seconds (default %(default)r).",
     )
+    parser.add_argument(
+        "--no-enqueue",
+        action="store_true",
+        help="Crawl and summarize only; skip pushing tasks to Redis.",
+    )
+    parser.add_argument(
+        "--enqueue-retries",
+        type=int,
+        default=DEFAULT_ENQUEUE_RETRIES,
+        help="Total attempts per task when enqueueing (default %(default)r).",
+    )
+    parser.add_argument(
+        "--retry-backoff",
+        type=float,
+        default=DEFAULT_RETRY_BACKOFF,
+        help="Base backoff delay in seconds between retries (default %(default)r).",
+    )
 
     args = parser.parse_args(argv)
 
@@ -103,4 +153,10 @@ def load_crawler_config(argv: list[str] | None = None) -> CrawlerConfig:
         out_base=args.out_base,
         log_level=args.log_level,
         http_timeout=args.http_timeout,
+        redis_host=args.redis_host,
+        redis_port=args.redis_port,
+        queue_name=args.queue_name,
+        no_enqueue=args.no_enqueue,
+        enqueue_retries=args.enqueue_retries,
+        retry_backoff=args.retry_backoff,
     )
