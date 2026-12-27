@@ -190,7 +190,7 @@ def test_run_loop_skips_failing_job_then_processes_valid(
     # The bad job wrote nothing; the following good job was still processed.
     assert not Path(bad["disk_path"]).exists()
     assert Path(good["disk_path"]).read_bytes() == b"<html>ok</html>"
-    assert any("download failed" in r.message.lower() for r in caplog.records)
+    assert any("permanently failed" in r.message.lower() for r in caplog.records)
 
 
 # --- main fails fast on a bad connection, never dequeues ------------------

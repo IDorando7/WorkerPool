@@ -1,0 +1,346 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Add Hypothesis to dev dependencies": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674577
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372682238
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372754713
+      }
+    ],
+    "2. Implement the retry driver in `worker/retry.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674661
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372683644
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372755645
+      }
+    ],
+    "3.1 Property: attempt count is bounded and exact (maps to design Property 1)": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674723
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372768252
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372935774
+      }
+    ],
+    "3.2 Property: backoff sequence and count are deterministic (maps to design Property 2)": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674787
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372769665
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372936884
+      }
+    ],
+    "3.3 Example: fail-then-succeed and always-fail": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674821
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372770687
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372937806
+      }
+    ],
+    "4. Add reliable-queue helpers to `common/queue.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674863
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372684979
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372757062
+      }
+    ],
+    "5.1 Property: claim then acknowledge is a round trip to empty (maps to design Property 3)": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674901
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372948662
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373029766
+      }
+    ],
+    "5.2 Property: an unacknowledged claim is never lost (maps to design Property 4)": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674929
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373030884
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373077798
+      }
+    ],
+    "5.3 Example: claim timeout and FIFO order": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372674963
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373076864
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373130532
+      }
+    ],
+    "6. Extend `worker/config.py` with retry and worker-id flags": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675006
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372685821
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372758195
+      }
+    ],
+    "7. Write config tests in `tests/test_worker_config.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675036
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372771709
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372934119
+      }
+    ],
+    "8. Rewrite the worker loop with reliable claim, retry, recovery in `worker/__main__.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675070
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372766897
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372933094
+      }
+    ],
+    "9.1 Property: malformed payloads are always acknowledged (maps to design Property 5)": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675105
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373137492
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373265991
+      }
+    ],
+    "9.2 Startup recovery ordering and acknowledge": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675138
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373267221
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373337985
+      }
+    ],
+    "9.3 Crash-then-recover and per-job isolation": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675169
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373338713
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373443862
+      }
+    ],
+    "9.4 Connection failure exits non-zero before any claim": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675202
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373444787
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373503976
+      }
+    ],
+    "10.1 Property: exactly-once delivery across two workers (maps to design Property 6)": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675238
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373136658
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373265075
+      }
+    ],
+    "11. Verify the full Phase 5 functional output": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675271
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373507663
+      },
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373579336
+      }
+    ],
+    "12. Optional: live multi-worker reliability demo": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372675305
+      }
+    ],
+    "3. Write retry property and example tests in `tests/test_retry.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798372937836
+      }
+    ],
+    "5. Write reliable-queue property and example tests in `tests/test_reliable_queue.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373130567
+      }
+    ],
+    "10. Write the parallel competing-consumers test in `tests/test_parallel_workers.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373265124
+      }
+    ],
+    "9. Write loop, recovery, and malformed tests in `tests/test_worker_loop_phase5.py`": [
+      {
+        "executionId": "478b11bc-d2c9-4787-993f-82abb466202a",
+        "chatSessionId": "sess_ed50ef24-4c56-4e7b-90f2-2cdb86648623",
+        "timestamp": 1798373504012
+      }
+    ]
+  }
+}

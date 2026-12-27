@@ -61,3 +61,46 @@ def dequeue(
         return None
     _key, payload = result
     return parse_message(payload)
+
+
+def claim(
+    client: redis.Redis,
+    queue_name: str,
+    inprogress_name: str,
+    timeout: int = 5,
+) -> str | None:
+    """Atomically move one job from ``queue_name`` to ``inprogress_name``.
+
+    Uses ``BRPOPLPUSH`` to pop the tail of the main queue and push it onto the
+    head of the per-worker in-progress list in a single atomic step, blocking
+    up to ``timeout`` seconds. The job therefore always lives somewhere in
+    Redis, so a crash between claiming and acknowledging never loses it.
+
+    Returns the raw JSON payload string that was moved, or ``None`` when the
+    timeout elapses on an empty queue. The payload is returned unparsed; the
+    caller decides how to validate and process it.
+    """
+    return client.brpoplpush(queue_name, inprogress_name, timeout=timeout)
+
+
+def acknowledge(
+    client: redis.Redis, inprogress_name: str, payload: str
+) -> int:
+    """Remove a completed job's ``payload`` from ``inprogress_name``.
+
+    Issues ``LREM`` with a count of ``1`` to drop a single matching entry from
+    the in-progress list, marking the job as terminally handled. Returns the
+    number of elements removed (``1`` when the payload was present, ``0`` when
+    it was not).
+    """
+    return client.lrem(inprogress_name, 1, payload)
+
+
+def peek_inprogress(client: redis.Redis, inprogress_name: str) -> list[str]:
+    """Return every raw payload currently on ``inprogress_name``.
+
+    Reads the whole in-progress list with ``LRANGE`` without removing anything,
+    so a worker can recover jobs left behind by a previous crash. Payloads are
+    returned unparsed in their stored order.
+    """
+    return client.lrange(inprogress_name, 0, -1)
