@@ -1,0 +1,373 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Extend `common/logging_setup.py` with format, file output, and fallback": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456341896
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456350759
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456402292
+      }
+    ],
+    "2. Add file-logging fallback on OS errors in `common/logging_setup.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456341988
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456407393
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456501909
+      }
+    ],
+    "3.1 Property: JSON-lines output is a per-line parse round trip (maps to design Property 3)": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342047
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456571141
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456662185
+      }
+    ],
+    "3.2 Example: plain default, format selection, and field presence": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342091
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456667221
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456724102
+      }
+    ],
+    "3.3 Example: file output creation, naming, console-also, and fallback": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342152
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456727466
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456843244
+      }
+    ],
+    "3.4 Edge case: unknown log level falls back to INFO": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342185
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456846436
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456879814
+      }
+    ],
+    "4. Implement `worker/stats.py` run counters": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342222
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456351693
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456403093
+      }
+    ],
+    "5.1 Property: outcome counters partition the claimed jobs (maps to design Property 1)": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342260
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456408828
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456564910
+      }
+    ],
+    "5.2 Property: summary equals final counter state (maps to design Property 2)": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342286
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456409686
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456500475
+      }
+    ],
+    "6. Add shared logging flags to `common/config.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342316
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456410673
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456502728
+      }
+    ],
+    "7. Extend `worker/config.py` with the logging fields and monitor interval": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342350
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456571972
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456663301
+      }
+    ],
+    "8. Write config tests in `tests/test_logging_config.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342390
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456884351
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456952595
+      }
+    ],
+    "9. Add the periodic monitor helper in `worker/__main__.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342426
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456885127
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456951880
+      }
+    ],
+    "10. Wire counters, monitor, and end-of-run summary into `worker/__main__.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342459
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456957088
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457147749
+      }
+    ],
+    "11. Update `master/__main__.py` logging call": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342490
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456958028
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457148372
+      }
+    ],
+    "12.1 Example: end-of-run summary on normal exit and all-zero when idle": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342523
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457152571
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457344259
+      }
+    ],
+    "12.2 Example: summary still logged after interrupt": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342557
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457347448
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457416236
+      }
+    ],
+    "12.3 Example: recovered jobs increment both recovered and their outcome": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342590
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457419405
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457492215
+      }
+    ],
+    "12.4 Example: periodic monitor on, off, and non-blocking": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342625
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457496617
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457614369
+      }
+    ],
+    "13. Verify Phase 6 output and regression": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342681
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457618662
+      },
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457700481
+      }
+    ],
+    "14. Optional: live JSON-lines + file-logging demo": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456342708
+      }
+    ],
+    "5. Write run-counter property tests in `tests/test_worker_stats.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456564956
+      }
+    ],
+    "3. Write logging-setup tests in `tests/test_logging_setup.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798456879861
+      }
+    ],
+    "12. Write worker loop and summary tests in `tests/test_worker_summary.py`": [
+      {
+        "executionId": "86ed6341-7f09-4408-a43f-70ac6b0022cb",
+        "chatSessionId": "sess_ac01f6cd-f4ba-4e1d-8eae-b9f7ee4a867b",
+        "timestamp": 1798457614403
+      }
+    ]
+  }
+}

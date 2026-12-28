@@ -48,7 +48,13 @@ def main(argv: list[str] | None = None) -> int:
     and no Redis contact is made.
     """
     config = load_crawler_config(argv)
-    log = setup_logging("master", config.log_level)
+    log = setup_logging(
+        "master",
+        config.log_level,
+        log_format=config.log_format,
+        log_file=config.log_file,
+        logs_dir=config.logs_dir,
+    )
     source = make_source(config)
     result = run_crawl(config, source, log)
     log.info(

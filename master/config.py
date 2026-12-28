@@ -11,6 +11,9 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from common.config import (
+    DEFAULT_LOG_FILE,
+    DEFAULT_LOG_FORMAT,
+    DEFAULT_LOGS_DIR,
     DEFAULT_QUEUE_NAME,
     DEFAULT_REDIS_HOST,
     DEFAULT_REDIS_PORT,
@@ -32,8 +35,9 @@ class CrawlerConfig:
 
     Carries the Phase 2 crawler settings plus the inherited Phase 1 connection
     fields (``redis_host``, ``redis_port``, ``queue_name``) so
-    :func:`common.queue.create_client` works unchanged, and the Phase 3 enqueue
-    flags (``no_enqueue``, ``enqueue_retries``, ``retry_backoff``).
+    :func:`common.queue.create_client` works unchanged, the shared Phase 6
+    logging fields (``log_format``/``log_file``/``logs_dir``), and the Phase 3
+    enqueue flags (``no_enqueue``, ``enqueue_retries``, ``retry_backoff``).
     """
 
     countries: list[str]
@@ -46,6 +50,9 @@ class CrawlerConfig:
     redis_host: str = DEFAULT_REDIS_HOST
     redis_port: int = DEFAULT_REDIS_PORT
     queue_name: str = DEFAULT_QUEUE_NAME
+    log_format: str = DEFAULT_LOG_FORMAT
+    log_file: bool = DEFAULT_LOG_FILE
+    logs_dir: str = DEFAULT_LOGS_DIR
     no_enqueue: bool = False
     enqueue_retries: int = DEFAULT_ENQUEUE_RETRIES
     retry_backoff: float = DEFAULT_RETRY_BACKOFF
@@ -156,6 +163,9 @@ def load_crawler_config(argv: list[str] | None = None) -> CrawlerConfig:
         redis_host=args.redis_host,
         redis_port=args.redis_port,
         queue_name=args.queue_name,
+        log_format=args.log_format,
+        log_file=args.log_file,
+        logs_dir=args.logs_dir,
         no_enqueue=args.no_enqueue,
         enqueue_retries=args.enqueue_retries,
         retry_backoff=args.retry_backoff,
